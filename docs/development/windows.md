@@ -2,6 +2,8 @@
 
 For your first upload, Arduino IDE on Windows provides a direct path to the USB-connected board.
 
+If you want help from an AI coding agent and haven't set one up, follow the optional [OpenCode on Windows + ChatGPT setup guide](../guide/windows-opencode-chatgpt.md). It doesn't require WSL2.
+
 1. Install [Arduino IDE](https://www.arduino.cc/en/software) and ESP32 board support following [Waveshare's Arduino guide](https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.54/Arduino).
 2. Install the libraries required by the example, using Waveshare's documented versions.
 3. Connect the board using a data-capable USB-C cable. Find its **COM port** in Device Manager or Arduino IDE.
