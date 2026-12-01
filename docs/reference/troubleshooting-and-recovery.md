@@ -33,7 +33,7 @@ After programming, disconnect/reconnect or power cycle if necessary. Only apply 
 
 Uploading your own sketch replaces the running firmware, but the factory application can be restored using Waveshare's published firmware.
 
-1. Open the [official firmware / assembly guide](https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.54/Instructions-For-Use) and its linked [firmware flashing and erasing instructions](https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.54/Firmware-Flashing-and-Erasing).
+1. Open the [official firmware / assembly guide](https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.54/Instructions-For-Use) and its linked [firmware flashing and erasing instructions](https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.54/Firmware-Flashing).
 2. Choose the **merged factory image for the Touch version**, not the LCD-only variant or an unrelated ESP32-S3 board.
 3. Follow Waveshare's currently published flashing tool instructions. Its guide specifies **flash address `0x00` for its merged factory image**; do not generalize that address to arbitrary binaries or Arduino sketches.
 4. Verify the file, destination board, port and flash settings before initiating an erase or flash.
