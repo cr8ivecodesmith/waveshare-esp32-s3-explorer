@@ -20,6 +20,8 @@ This is a set of small invitations to explore the [Waveshare ESP32-S3-Touch-LCD-
 
 If you already know your tooling, skip directly to the first upload. If you're new to coding, take your time: you can ask an assistant to explain each step before approving changes.
 
+**New to coding agents on Windows?** Start with the optional [OpenCode + ChatGPT setup walkthrough](windows-opencode-chatgpt.md). It uses native Windows tools, so WSL2 isn't required.
+
 ## What you need
 
 - The **Touch** model, not the similarly named LCD-only model
