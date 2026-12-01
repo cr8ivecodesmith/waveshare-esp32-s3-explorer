@@ -30,7 +30,7 @@ There are [project ideas](docs/project-ideas.md) to browse and a [troubleshootin
 
 ## AI-assisted development
 
-Use OpenCode, Codex, another agent, or no agent at all. The repository includes [project guidance for coding agents](AGENTS.md) and an [optional local-context template](AGENTS.local.example.md).
+Use OpenCode, Codex, another agent, or no agent at all. For first-time agent users on Windows, see the optional [native Windows OpenCode + ChatGPT walkthrough](docs/guide/windows-opencode-chatgpt.md) (no WSL2 required). The repository includes [project guidance for coding agents](AGENTS.md) and an [optional local-context template](AGENTS.local.example.md).
 
 An assistant can help you plan, edit code, and perhaps compile it. It **cannot confirm what appeared on your physical device** unless you supply that observation.
 
